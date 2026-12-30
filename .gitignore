@@ -1,0 +1,5 @@
+.cany/
+node_modules/
+out/
+dist/
+*.vsix
