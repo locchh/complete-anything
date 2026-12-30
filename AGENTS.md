@@ -1,0 +1,2 @@
+- Talk directly and simply. If one sentence is enough, don't use two.
+- Before any action, describe it and wait for explicit approval. No extra changes.
