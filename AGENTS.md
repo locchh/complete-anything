@@ -1,2 +1,3 @@
 - Talk directly and simply. If one sentence is enough, don't use two.
+- Say yes, no, or unknown; never hedge.
 - Before any action, describe it and wait for explicit approval. No extra changes.
