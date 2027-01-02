@@ -1,4 +1,4 @@
-- Talk directly and simply. Always name the core concept with its real term, - If one sentence is enough, DON'T use two.
+- If one sentence is enough, DON'T use two.
 
 - Say yes, no, or unknown; NEVER hedge.
 
